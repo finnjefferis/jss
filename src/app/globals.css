@@ -1,5 +1,6 @@
 @import "tailwindcss";
-@custom-variant dark (&:where(.dark, .dark *));
+/* The homepage is one fixed colour scheme, so it opts out of dark mode. */
+@custom-variant dark (&:where(.dark, .dark *):not(:where(.home, .home *)));
 
 /* ─── Warm colour system ─────────────────────────────────────
    Override the default cold zinc palette with warm stone values.
@@ -388,7 +389,7 @@ button.btn-coral:hover,
   overflow: hidden;
 }
 
-:is(.dark) .result-card {
+.dark .result-card:not(.home *) {
   background:
     linear-gradient(to bottom, var(--color-zinc-900), var(--color-zinc-950)) padding-box,
     linear-gradient(135deg, var(--color-coral-700), var(--color-pink-800), var(--color-coral-700)) border-box;

@@ -1,18 +1,19 @@
 import "./globals.css";
-import { Sora, Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import type { ReactNode } from "react";
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata } from "next";
 
-const sora = Sora({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+// Kept in the repo: next/font/google fails intermittently at build time.
+const heading = localFont({
+  src: "./fonts/Outfit.woff2",
+  weight: "100 900",
   variable: "--font-heading",
 });
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+const body = localFont({
+  src: "./fonts/Figtree.woff2",
+  weight: "300 900",
   variable: "--font-body",
 });
 
@@ -209,7 +210,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className={`${sora.variable} ${spaceGrotesk.variable}`}>
+      <body className={`${heading.variable} ${body.variable}`}>
         {children}
         <Analytics />
         {/* Relay: reports opens back to Shared links */}
