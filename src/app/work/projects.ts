@@ -35,11 +35,11 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     title: "eDivert",
     role: "Website Refresh",
     tags: ["Design", "Dev", "SEO"],
-    summary: "Modern refresh for a virtual assistant company. The old site wasn't converting. Now it does.",
+    summary: "Modern refresh for a virtual assistant company. Clearer, faster to read and built for phones.",
     image: "/edivertnew.png",
     externalLink: "https://www.edivert.co.uk/",
     challenge:
-      "eDivert is a virtual assistant and personal assistant company. Their old website wasn't working for them. Outdated design, poor mobile experience, and no enquiries coming through. We refreshed it so it actually converts.",
+      "eDivert is a virtual assistant and personal assistant company. Their old website wasn't working for them. Outdated design, poor mobile experience, and no enquiries coming through. We gave it a modern design, a proper mobile layout and clear calls to action.",
     outcomes: ["Modern, professional design", "Mobile-first approach", "Clear calls to action"],
     beforeSrc: "/edivbefore.png",
     afterSrc: "/edivafter.png",

@@ -48,7 +48,7 @@ export default function WorkIndexPage() {
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-amber-600 dark:text-amber-400">Work</p>
           <h1 className="text-3xl font-bold text-zinc-900 dark:text-zinc-100 md:text-4xl">
             Real projects,{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-coral-600 to-pink-600">real results.</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-coral-600 to-pink-600">real businesses.</span>
           </h1>
           <p className="mt-4 text-zinc-500 dark:text-zinc-400">
             Websites and business systems for trades, clubs, studios and professional services,

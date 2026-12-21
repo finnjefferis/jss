@@ -43,7 +43,7 @@ export const INDUSTRIES: IndustryTip[] = [
       "Post before/after photos of completed jobs to Google Business weekly",
       "List all the towns and postcodes you cover on your service area page",
     ],
-    ctaText: "We've helped trades businesses like Naxco Services go from 2 to 14 enquiries a month.",
+    ctaText: "We build websites for trades businesses, including Naxco Services and Northstar Plumbing & Heating.",
   },
   {
     id: "electrician",
@@ -151,7 +151,7 @@ export const INDUSTRIES: IndustryTip[] = [
       "Add your address and parking info to make visiting easy",
       "Ask happy clients to leave Google reviews — aim for 5+ per month",
     ],
-    ctaText: "We've helped salons and beauty businesses grow their bookings online.",
+    ctaText: "We build websites that make it easy for clients to book.",
   },
   {
     id: "personal-trainer",

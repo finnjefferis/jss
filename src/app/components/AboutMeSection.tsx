@@ -64,20 +64,6 @@ export function AboutMeSection() {
                 things simple, honest, and focused on getting you results.
               </p>
             </div>
-
-            {/* Stats row */}
-            <div className="mt-10 grid grid-cols-3 gap-3">
-              {[
-                { value: "20+", label: "Sites built" },
-                { value: "5+", label: "Years exp." },
-                { value: "100%", label: "Direct contact" },
-              ].map((stat) => (
-                <div key={stat.label} className="rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 p-4 text-center">
-                  <p className="text-xl font-bold text-zinc-900 dark:text-zinc-100">{stat.value}</p>
-                  <p className="text-[11px] text-zinc-500 dark:text-zinc-400 font-medium">{stat.label}</p>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </div>

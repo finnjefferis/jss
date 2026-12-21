@@ -156,7 +156,13 @@ const TIERS: Tier[] = [
     highlight: true,
     badge: "The full setup",
     note: "Fixed price agreed after a short workflow review.",
-    example: null,
+    example: {
+      clientName: "Padel Quarter",
+      clientType: "Padel club, Portsmouth",
+      image: "/padelquarter.png",
+      slug: "padelquarter",
+      result: "A website for the club, and a hub behind it for members, enquiries and reviews.",
+    },
   },
   {
     id: "commerce",
@@ -673,30 +679,7 @@ function PackageQuiz() {
                                 View case study <ArrowRight className="h-3 w-3" />
                               </Link>
                             </>
-                          ) : (
-                            <>
-                              <div>
-                                <p className={`text-xs font-bold transition-colors duration-300 ${active ? "text-white/60" : "text-zinc-400"}`}>Heating &amp; gas services</p>
-                                <p className={`text-sm font-bold transition-colors duration-300 ${active ? "text-white" : "text-zinc-800 dark:text-zinc-100"}`}>Island Gas</p>
-                              </div>
-                              <p className={`text-xs leading-relaxed transition-colors duration-300 ${active ? "text-white/80" : "text-zinc-600 dark:text-zinc-300"}`}>
-                                Island Gas runs day to day on a system we built &mdash; quotes, job records, gas certificates, WhatsApp and invoicing in one place.
-                              </p>
-                              <div className="grid grid-cols-2 gap-3">
-                                <div className={`rounded-xl p-4 transition-colors duration-300 ${active ? "bg-white/10" : "bg-coral-50 dark:bg-coral-950/40 border border-coral-100 dark:border-coral-900"}`}>
-                                  <p className={`text-xl font-extrabold transition-colors duration-300 ${active ? "text-white" : "text-zinc-900 dark:text-white"}`}>1,890</p>
-                                  <p className={`text-[10px] font-bold uppercase tracking-wider transition-colors duration-300 ${active ? "text-white/50" : "text-zinc-400"}`}>Jobs in one system</p>
-                                </div>
-                                <div className={`rounded-xl p-4 transition-colors duration-300 ${active ? "bg-white/10" : "bg-coral-50 dark:bg-coral-950/40 border border-coral-100 dark:border-coral-900"}`}>
-                                  <p className={`text-xl font-extrabold transition-colors duration-300 ${active ? "text-white" : "text-zinc-900 dark:text-white"}`}>10,400+</p>
-                                  <p className={`text-[10px] font-bold uppercase tracking-wider transition-colors duration-300 ${active ? "text-white/50" : "text-zinc-400"}`}>Bookings managed</p>
-                                </div>
-                              </div>
-                              <Link href="/software/relay" className={`inline-flex items-center gap-1.5 text-xs font-bold transition-colors duration-300 ${active ? "text-white/70 hover:text-white" : "text-coral-600 dark:text-coral-400 hover:text-coral-700"}`}>
-                                See the system in action <ArrowRight className="h-3 w-3" />
-                              </Link>
-                            </>
-                          )}
+                          ) : null}
                         </div>
                       </div>
                     );

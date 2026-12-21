@@ -19,7 +19,6 @@ import {
   MessageSquare,
   Calendar,
   Code2,
-  Layers,
   PoundSterling,
   Shield,
 } from "lucide-react";
@@ -286,21 +285,6 @@ export default function SoftwarePage() {
                   </div>
                   {/* Code lines — animated typing */}
                   <TerminalTyping />
-                </div>
-
-                {/* Floating cards */}
-                <div className="absolute -bottom-4 -left-6 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-xl px-4 py-3 flex items-center gap-3">
-                  <div className="h-9 w-9 rounded-lg bg-emerald-100 dark:bg-emerald-950 flex items-center justify-center">
-                    <Layers className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
-                  </div>
-                  <div>
-                    <p className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
-                      3 projects shipped
-                    </p>
-                    <p className="text-[10px] text-zinc-400">
-                      Real software, real results
-                    </p>
-                  </div>
                 </div>
 
                 <div className="absolute -top-3 -right-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-xl px-4 py-3 flex items-center gap-3">

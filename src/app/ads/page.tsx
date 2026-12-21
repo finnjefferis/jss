@@ -20,9 +20,7 @@ import {
   Sparkles,
   Target,
   TrendingUp,
-  Zap,
 } from "lucide-react";
-import { AdDashboardAnimated } from "../components/AdDashboardAnimated";
 import { SceneStage } from "../components/RelayShowcase";
 import { PipelineScene } from "../relay/pipeline";
 
@@ -49,7 +47,7 @@ const CAPABILITIES = [
     Icon: Brain,
     title: "AI-Written Ad Copy",
     description:
-      "We use AI to generate, test, and refine ad copy that actually converts. Hundreds of variations tested so you don't waste budget on guesswork.",
+      "We use AI to generate, test, and refine ad copy that actually converts.",
   },
   {
     Icon: Target,
@@ -166,7 +164,7 @@ export default function AdsPage() {
           </div>
 
           <div className="mx-auto max-w-6xl px-5 md:px-8 relative z-10">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div className="grid grid-cols-1 gap-12">
               {/* Left: text */}
               <div>
                 <p
@@ -222,58 +220,6 @@ export default function AdsPage() {
                 </div>
               </div>
 
-              {/* Right: ad performance mockup */}
-              <div
-                data-reveal
-                style={{ "--d": 300 } as React.CSSProperties}
-                className="hidden lg:block relative py-6 px-8"
-              >
-                <div className="absolute -inset-6 bg-gradient-to-tr from-coral-100/40 dark:from-coral-950/30 to-pink-100/40 dark:to-pink-950/30 rounded-3xl blur-2xl -z-10" />
-
-                {/* Dashboard mockup */}
-                <div className="rounded-2xl border border-zinc-200 dark:border-zinc-700 bg-zinc-900 shadow-2xl overflow-hidden">
-                  {/* Title bar */}
-                  <div className="flex items-center gap-1.5 px-4 py-3 border-b border-zinc-800">
-                    <span className="h-3 w-3 rounded-full bg-red-400" />
-                    <span className="h-3 w-3 rounded-full bg-amber-400" />
-                    <span className="h-3 w-3 rounded-full bg-emerald-400" />
-                    <span className="ml-3 text-xs text-zinc-500 font-mono">
-                      ad-dashboard
-                    </span>
-                  </div>
-                  {/* Animated dashboard metrics */}
-                  <AdDashboardAnimated />
-                </div>
-
-                {/* Floating cards */}
-                <div className="absolute -bottom-4 -left-6 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-xl px-4 py-3 flex items-center gap-3">
-                  <div className="h-9 w-9 rounded-lg bg-emerald-100 dark:bg-emerald-950 flex items-center justify-center">
-                    <TrendingUp className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
-                  </div>
-                  <div>
-                    <p className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
-                      3.2x avg ROAS
-                    </p>
-                    <p className="text-[10px] text-zinc-400">
-                      Return on ad spend
-                    </p>
-                  </div>
-                </div>
-
-                <div className="absolute -top-3 -right-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 shadow-xl px-4 py-3 flex items-center gap-3">
-                  <div className="h-9 w-9 rounded-lg bg-coral-100 dark:bg-coral-950 flex items-center justify-center">
-                    <Zap className="h-4 w-4 text-coral-600 dark:text-coral-400" />
-                  </div>
-                  <div>
-                    <p className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
-                      AI-optimised
-                    </p>
-                    <p className="text-[10px] text-zinc-400">
-                      24/7 campaign tuning
-                    </p>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
           <ScrollArrow target="pipeline" />

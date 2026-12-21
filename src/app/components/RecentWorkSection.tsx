@@ -33,7 +33,7 @@ const PROJECTS = [
     key: "edivert" as ProjectKey,
     title: "eDivert",
     role: "Website Refresh",
-    summary: "Modern refresh for a virtual assistant company. The old site wasn't converting. Now it does.",
+    summary: "Modern refresh for a virtual assistant company. Clearer, faster to read and built for phones.",
     image: "/edivertnew.png",
     alt: "eDivert website",
     tags: ["Design", "Dev", "SEO"],

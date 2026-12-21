@@ -182,7 +182,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-6 max-w-sm mx-auto">
             {isSoftware
               ? "We build internal tools, dashboards, and automations that save time and surface real data."
-              : "A focused project, delivered fast, with measurable results."}
+              : "A focused project, built by the person you talk to."}
           </p>
           <a
             href="https://wa.me/447887034503?text=Hi%20Finn%2C%20I%27d%20like%20to%20discuss%20a%20project."

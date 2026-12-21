@@ -57,13 +57,13 @@ const PACKAGES: Record<string, PackageData> = {
       slug: "naxco",
       story:
         "Naxco is a local property maintenance company. Their old site was text-heavy, hard to navigate on mobile, and simply wasn't generating leads. We rebuilt it from scratch — clarified what they do, added trust signals, and made it dead simple to get in touch.",
-      result: "A site they're proud to hand out on a business card, live in under 10 days.",
+      result: "A clear, modern site that says what they do and makes it easy to get in touch.",
       quote: "JSS have done a great job at updating my website. I have asked them to manage the social media also. Good service.",
       tags: ["Design", "Dev", "Copy"],
     },
     includes: [
       { title: "Up to 5 pages", description: "Home, About, Services, Contact — whatever you need, up to five pages built and polished." },
-      { title: "Mobile-first design", description: "Looks sharp on every screen. Over 60% of web traffic is mobile — we build for it first." },
+      { title: "Mobile-first design", description: "Looks sharp on every screen. We build for phones first." },
       { title: "Contact form", description: "Simple, reliable enquiry form wired directly to your inbox." },
       { title: "Basic SEO setup", description: "Page titles, meta descriptions, and a clean structure that Google can index properly." },
       { title: "Google Business setup", description: "We set up or optimise your Google Business profile so you show up in local searches and Maps." },
@@ -109,7 +109,7 @@ const PACKAGES: Record<string, PackageData> = {
       image: "/edivertnew.png",
       slug: "edivert",
       story:
-        "eDivert is a virtual assistant and personal assistant company with real expertise and a strong client base. Their website didn't reflect any of that. Outdated design, poor mobile experience, no clear calls to action. We rebuilt it so it actually converts — and gave them CMS access so they can keep it fresh themselves.",
+        "eDivert is a virtual assistant and personal assistant company with real expertise and a strong client base. Their website didn't reflect any of that. Outdated design, poor mobile experience, no clear calls to action. We rebuilt it with clear calls to action, and gave them CMS access so they can keep it fresh themselves.",
       result: "Modern, conversion-focused design. They now manage their own content without touching code.",
       quote: "Working with Finlay and the Team at Jefferis Software this past few weeks has been a great experience. From our first meeting I felt Finlay understood what we are trying to achieve and whilst he followed the brief, he also added valuable suggestions that have enhanced our site both in web browser and especially on smart phones. The project completed on time and to budget - also a great win for us. I highly recommend the Jefferis Software team for your future website developments.",
       tags: ["Design", "Dev", "CMS", "SEO"],
@@ -160,12 +160,13 @@ const PACKAGES: Record<string, PackageData> = {
       "We look at how your business actually runs, then build both: the site that brings work in, and the software that handles the quotes, invoices, jobs and messages once it lands. From £2,500, then £79/mo.",
     trustSignals: ["From £2,500 one-time build", "£79/mo software, hosting & support", "Your existing records moved in"],
     example: {
-      clientName: "Island Gas",
-      clientType: "Heating & gas services",
-      link: "/software/relay",
+      clientName: "Padel Quarter",
+      clientType: "Padel club, Portsmouth",
+      image: "/padelquarter.png",
+      slug: "padelquarter",
       story:
-        "Island Gas is a heating and gas business whose records lived in a paper diary and a patchwork of apps. We moved the whole operation onto one system: 1,890 jobs with their history, quotes, gas safety certificates, WhatsApp messages and invoicing — in one place, on the phone as well as the desktop.",
-      result: "Quotes, certificates and invoices now come off the back of each job — instead of being evening homework.",
+        "Padel Quarter is a padel club at The Admiral Park in Portsmouth. The website covers courts, coaching and memberships, and behind it sits a hub for the club's members, enquiries and reviews.",
+      result: "The website and the system behind it, built together.",
       tags: ["Workflow", "Software", "Migration"],
     },
     includes: [

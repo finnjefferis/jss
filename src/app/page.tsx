@@ -1,10 +1,8 @@
 import { NavHeader } from "./components/NavHeader";
 import { HeroSection } from "./components/HeroSection";
-import { ValueProposition } from "./components/ValueProposition";
 import { PricingTiers } from "./components/PricingTiers";
 import { ContactSection } from "./components/ContactUs";
 import { RecentWorkSection } from "./components/RecentWorkSection";
-import { AboutSection } from "./components/AboutSection";
 import { AboutMeSection } from "./components/AboutMeSection";
 import { Footer } from "./components/Footer";
 import type { Metadata } from "next";
@@ -23,10 +21,6 @@ export default function Page() {
       <NavHeader />
 
       <HeroSection />
-
-      <AboutSection />
-
-      <ValueProposition />
 
       <PricingTiers />
 
