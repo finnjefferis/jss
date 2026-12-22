@@ -49,6 +49,7 @@ export function NavHeader() {
               className="rounded-lg dark:invert"
             />
           </div>
+          <span className="h-4 w-4 rounded-full bg-coral-500" />
           Jefferis Software Solutions
         </a>
 

@@ -524,7 +524,7 @@ function PackageQuiz() {
 
   return (
     <div className="relative">
-      
+      <div className="pointer-events-none absolute -inset-3 rounded-[2rem] bg-gradient-to-b from-coral-500/10 via-pink-500/5 to-transparent blur-xl" />
 
       <div
         ref={containerRef}
@@ -988,6 +988,61 @@ function TierCard({ tier, mobileFocused = false }: { tier: typeof TIERS[0]; mobi
   );
 }
 
+/* ─── Software callout ─── */
+
+function SoftwareCallout() {
+  const [focused, setFocused] = useState(false);
+  const ref = useRef<HTMLAnchorElement>(null);
+  const isMobile = useIsMobile();
+
+  useEffect(() => {
+    if (!isMobile) { setFocused(false); return; }
+    const el = ref.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setFocused(entry.isIntersecting),
+      { threshold: 0.6 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [isMobile]);
+
+  return (
+    <Link
+      ref={ref}
+      href="/software"
+      className={`group rounded-2xl border bg-zinc-50 dark:bg-zinc-900 p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6 hover:border-coral-300 dark:hover:border-coral-700 transition-colors duration-300 ${
+        focused
+          ? "border-coral-400 dark:border-coral-500"
+          : "border-zinc-200 dark:border-zinc-800"
+      }`}
+    >
+      <div className={`flex-shrink-0 h-14 w-14 rounded-2xl flex items-center justify-center transition-colors duration-300 ${
+        focused ? "bg-coral-100 dark:bg-coral-900" : "bg-coral-50 dark:bg-coral-950"
+      } group-hover:bg-coral-100 dark:group-hover:bg-coral-900`}>
+        <Cpu className="h-7 w-7 text-coral-600 dark:text-coral-400" />
+      </div>
+      <div className="flex-1 min-w-0">
+        <p className="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-1">Custom Software</p>
+        <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mb-1">Development is the easy bit.</h3>
+        <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
+          Deploying it securely and marketing it correctly &mdash; that&apos;s where most projects fall apart. That&apos;s exactly where we shine.
+        </p>
+      </div>
+      <div className="flex-shrink-0">
+        <span className={`inline-flex items-center gap-2 rounded-xl border px-5 py-3 text-sm font-semibold transition-colors duration-300 whitespace-nowrap group-hover:border-coral-300 dark:group-hover:border-coral-600 group-hover:text-coral-600 dark:group-hover:text-coral-400 ${
+          focused
+            ? "border-coral-300 dark:border-coral-600 text-coral-600 dark:text-coral-400"
+            : "border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300"
+        }`}>
+          See what we build
+          <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+        </span>
+      </div>
+    </Link>
+  );
+}
+
 /* ─── Full menu (collapsible) ─── */
 
 function FullMenu({ className = "mt-16", label }: { className?: string; label?: string }) {
@@ -1026,20 +1081,29 @@ export function PricingTiers() {
   const sectionRef = useReveal<HTMLElement>(0.1);
 
   return (
-    <section ref={sectionRef} id="services" className="relative py-20 md:py-28 bg-[#fff8f1] overflow-hidden">
+    <section ref={sectionRef} id="services" className="relative py-16 md:py-24 bg-zinc-50 dark:bg-zinc-950 overflow-hidden">
 
       <div className="mx-auto max-w-6xl px-5 md:px-8 relative z-10">
         <div id="plan" className="text-center mb-16 scroll-mt-24">
-          <h2 className="text-4xl font-extrabold tracking-tight text-zinc-900 md:text-6xl mb-4">
-            What would yours cost?
+          <p data-reveal style={{ "--d": 0 } as React.CSSProperties} className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-amber-500">
+            Packages & Pricing
+          </p>
+          <h2 data-reveal style={{ "--d": 80 } as React.CSSProperties} className="text-3xl font-bold text-zinc-900 dark:text-white md:text-4xl lg:text-5xl mb-4">
+            Four questions.{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-coral-500 to-pink-500 inline-block pb-1" data-gradient style={{ "--gd": 300 } as React.CSSProperties}>
+              A straight answer.
+            </span>
           </h2>
-          <p className="text-lg text-zinc-600 max-w-xl mx-auto">
-            Answer a few questions and you&apos;ll see the right package and its price. No email needed.
+          <p data-reveal style={{ "--d": 160 } as React.CSSProperties} className="text-base text-zinc-500 dark:text-zinc-400 max-w-xl mx-auto">
+            The right package and the price, on the spot — no email needed to see it.
           </p>
         </div>
 
         <PackageQuiz />
 
+        <div className="mt-10">
+          <SoftwareCallout />
+        </div>
       </div>
     </section>
   );
